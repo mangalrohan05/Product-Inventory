@@ -96,5 +96,3 @@ This project is for educational and learning purposes.
 - Optimize it for **GitHub stars & profile showcase**?
 
 Say the word and I’ll refine it further 🚀
-## 📂 Project Structure
-
