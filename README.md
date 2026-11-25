@@ -1,98 +1,40 @@
-# Product Inventory Management App
+# Product Inventory Management App 📦
 
-A full-stack **Product Inventory Management System** built to manage users, products, and orders with secure authentication and role-based access.  
-This project was developed as part of a **Full Stack Web Development Internship** and focuses on real-world backend–frontend integration.
+> Full-stack inventory management system — MERN stack with Sequelize ORM, JWT auth, and role-based access. Built during Full Stack Web Development Internship at Xebia.
 
----
+[![React](https://img.shields.io/badge/React-Frontend-blue?logo=react)](https://react.dev)
+[![Node.js](https://img.shields.io/badge/Node.js-Backend-green?logo=node.js)](https://nodejs.org)
+[![MongoDB](https://img.shields.io/badge/MongoDB-Database-green?logo=mongodb)](https://mongodb.com)
 
-## 🚀 Features
+## Features
 
-- User authentication using **JWT**
-- Role-based access control (**Admin / User**)
-- Product management (Create, Read, Update, Delete)
-- Order handling and inventory tracking
-- Secure RESTful APIs
-- Responsive frontend interface
-- Clean separation of frontend and backend
+- **CRUD Operations** — create, read, update, delete products, orders, and users
+- **JWT Authentication** — secure login with token-based auth and protected routes
+- **Role-based Access** — admin and standard user roles with different permissions
+- **Order Management** — track order status, quantities, and history
+- **Sequelize ORM** — structured data models with relations (Users <-> Products <-> Orders)
 
----
+## Tech Stack
 
-## 🛠️ Tech Stack
+| Layer | Technology |
+|---|---|
+| Frontend | React, React Router, Tailwind CSS |
+| Backend | Node.js, Express.js |
+| ORM | Sequelize |
+| Database | MongoDB |
+| Auth | JWT (jsonwebtoken, bcrypt) |
 
-### Frontend
-- React.js
-- JavaScript (ES6+)
-- HTML5, CSS3
-- Tailwind CSS
+## Setup
 
-### Backend
-- Node.js
-- Express.js
-- Sequelize ORM
-- MariaDB / MySQL
-- JWT Authentication
-
-### Tools & Platforms
-- Git & GitHub
-- Postman (API testing)
-- VS Code
-
----
-
-## 📂 Project Structure
-
-Product-Inventory/
-│
-├── frontend/ # React frontend
-│
-├── beckend/ # Node.js + Express backend
-│
-└── README.md
-
-
----
-
-## ⚙️ Installation & Setup
-
-### 1️⃣ Clone the repository
-
-git clone https://github.com/mangalrohan05/Product-Inventory.git
+```bash
+git clone https://github.com/mangalrohan05/Product-Inventory
 cd Product-Inventory
 
-### 2️⃣ Backend Setup
-cd beckend
-npm install
-
-
-Create a .env file and add:
-PORT=5000
-DB_HOST=localhost
-DB_USER=your_db_user
-DB_PASSWORD=your_db_password
-DB_NAME=product_inventory
-JWT_SECRET=your_secret_key
-
-Start the backend server:
+# Backend
+cd beckend && npm install
+# Create .env with DB_URI and JWT_SECRET
 npm start
 
-
-### 3️⃣ Frontend Setup
-cd frontend
-npm install
-npm start
-
-http://localhost:3000
-
-
-This project is for educational and learning purposes.
-
-
-
----
-
-### Want me to:
-- Make it **more impressive for recruiters**?
-- Add **API endpoint documentation**?
-- Optimize it for **GitHub stars & profile showcase**?
-
-Say the word and I’ll refine it further 🚀
+# Frontend (new terminal)
+cd ../frontend && npm install && npm run dev
+```
